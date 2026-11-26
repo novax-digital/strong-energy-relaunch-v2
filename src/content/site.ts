@@ -20,9 +20,9 @@ export const site = {
   },
   openingHours: ["Mo-Do: 8:00-17:00 Uhr", "Fr: 8:00-15:30 Uhr"],
   social: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/company/strong-energy" },
-    { label: "YouTube", href: "https://youtube.com" },
-    { label: "Instagram", href: "https://www.instagram.com/strongenergy.eu/" }
+    { label: "LinkedIn", href: "https://de.linkedin.com/company/strongenergygroup" },
+    { label: "YouTube", href: "https://www.youtube.com/@STRONGENERGY-EU" },
+    { label: "Instagram", href: "https://www.instagram.com/strongenergygroup" }
   ],
   appLinks: {
     apple: "https://apps.apple.com/en/app/6503048954",
