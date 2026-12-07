@@ -1,6 +1,48 @@
 {
   "alfred-10": {
     "name": "Alfred 10",
+    "imageDetails": {
+      "/assets/media/alfred-10-installation-frontal.webp": {
+        "alt": "ALFRED 10 with stacked battery modules in a utility room",
+        "fit": "contain"
+      },
+      "/assets/media/alfred-10-schaltfeld.webp": {
+        "alt": "ALFRED 10 switch panel with meter and switches labelled Backup, Normal and Grid",
+        "fit": "contain"
+      },
+      "/assets/media/alfred-10-kabelanschluesse.webp": {
+        "alt": "Close-up of the cable connectors on the side of the ALFRED 10",
+        "fit": "contain"
+      },
+      "/assets/media/1773354590819-img-8967-scaled-3039d983.webp": {
+        "alt": "ALFRED 10 installed by T&S Solar beside a basement window",
+        "fit": "contain"
+      },
+      "/assets/media/1773354594932-alfred-10-24-kwh-3-576x1024-cb40c15d.jpg": {
+        "alt": "Front view of a 24 kWh ALFRED 10 at a customer site",
+        "fit": "contain"
+      },
+      "/assets/media/1773354594705-alfred-10-24-kwh-4-576x1024-5852b7d0.jpg": {
+        "alt": "Side view of the ALFRED 10 showing the labels on the battery modules",
+        "fit": "contain"
+      },
+      "/assets/media/1774002378893-image-33-3db1620f.jpg": {
+        "alt": "24 kWh ALFRED 10 beside an IDM heat pump",
+        "fit": "contain"
+      },
+      "/assets/media/1774002385127-image-34-86bc82a0.jpg": {
+        "alt": "Cables connected to the side of the ALFRED 10 in the IDM heat pump installation",
+        "fit": "contain"
+      },
+      "/assets/media/1774002325837-image-28-ce9c0c77.jpg": {
+        "alt": "Close-up of the red rotary switch and the backup switch in the switch panel",
+        "fit": "contain"
+      },
+      "/assets/media/1774002334225-image-30-e136b8b7.jpg": {
+        "alt": "Tablet showing the system dashboard at the site with the IDM heat pump",
+        "fit": "contain"
+      }
+    },
     "subtitle": "All-in-One Battery Storage",
     "shortDescription": "Inverter and battery storage in one device (IP65, installation under 45 min.)",
     "description": "The Alfred 10 by Strong Energy is a modular, compact energy storage system suitable for both residential and commercial applications. With a powerful 10 kW inverter and a battery with up to 24 kWh storage capacity, Alfred 10 provides reliable energy supply – even in backup power mode at full capacity. Thanks to the integrated switchbox and plug & play functionality, the system is easy to install and ideal for flexible, space-saving applications. Awarded the Red Dot Design Award 2024.",

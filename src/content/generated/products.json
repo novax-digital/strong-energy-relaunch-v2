@@ -8,9 +8,59 @@
     "images": [
       "/assets/alfred-02-C1Z1mvvG.webp",
       "/assets/alfred-04-G_kDy_V8.webp",
-      "/assets/alfred-11-BV_FwY-1.webp",
-      "/assets/alfred-04v-CCZjfPiC.jpg"
+      "/assets/media/alfred-10-installation-frontal.webp",
+      "/assets/media/alfred-10-schaltfeld.webp",
+      "/assets/media/alfred-10-kabelanschluesse.webp",
+      "/assets/media/1773354590819-img-8967-scaled-3039d983.webp",
+      "/assets/media/1773354594932-alfred-10-24-kwh-3-576x1024-cb40c15d.jpg",
+      "/assets/media/1773354594705-alfred-10-24-kwh-4-576x1024-5852b7d0.jpg",
+      "/assets/media/1774002378893-image-33-3db1620f.jpg",
+      "/assets/media/1774002385127-image-34-86bc82a0.jpg",
+      "/assets/media/1774002325837-image-28-ce9c0c77.jpg",
+      "/assets/media/1774002334225-image-30-e136b8b7.jpg"
     ],
+    "imageDetails": {
+      "/assets/media/alfred-10-installation-frontal.webp": {
+        "alt": "ALFRED 10 mit gestapelten Batteriemodulen im Technikraum",
+        "fit": "contain"
+      },
+      "/assets/media/alfred-10-schaltfeld.webp": {
+        "alt": "Schaltfeld des ALFRED 10 mit Zähler und Schaltern für Backup, Normal und Grid",
+        "fit": "contain"
+      },
+      "/assets/media/alfred-10-kabelanschluesse.webp": {
+        "alt": "Seitliche Kabelanschlüsse am ALFRED 10 in der Nahaufnahme",
+        "fit": "contain"
+      },
+      "/assets/media/1773354590819-img-8967-scaled-3039d983.webp": {
+        "alt": "Von T&S Solar installierter ALFRED 10 neben einem Kellerfenster",
+        "fit": "contain"
+      },
+      "/assets/media/1773354594932-alfred-10-24-kwh-3-576x1024-cb40c15d.jpg": {
+        "alt": "Frontansicht eines ALFRED 10 mit 24 kWh bei einem Kunden",
+        "fit": "contain"
+      },
+      "/assets/media/1773354594705-alfred-10-24-kwh-4-576x1024-5852b7d0.jpg": {
+        "alt": "Seitenansicht des ALFRED 10 mit Typenschildern an den Batteriemodulen",
+        "fit": "contain"
+      },
+      "/assets/media/1774002378893-image-33-3db1620f.jpg": {
+        "alt": "ALFRED 10 mit 24 kWh neben einer IDM-Wärmepumpe",
+        "fit": "contain"
+      },
+      "/assets/media/1774002385127-image-34-86bc82a0.jpg": {
+        "alt": "Seitlich angeschlossene Kabel am ALFRED 10 bei der Installation mit IDM-Wärmepumpe",
+        "fit": "contain"
+      },
+      "/assets/media/1774002325837-image-28-ce9c0c77.jpg": {
+        "alt": "Nahaufnahme des roten Drehschalters und des Backup-Schalters im Schaltfeld",
+        "fit": "contain"
+      },
+      "/assets/media/1774002334225-image-30-e136b8b7.jpg": {
+        "alt": "Tablet mit der Anlagenübersicht beim Kunden mit IDM-Wärmepumpe",
+        "fit": "contain"
+      }
+    },
     "heroVideo": "/videos/alfred-hero.mp4",
     "heroVideoWebm": "/videos/alfred-hero.webm",
     "productVideo": "https://qyxshvsbovymfodqnvfq.supabase.co/storage/v1/object/public/product-videos//ALFRED1025.mp4",
